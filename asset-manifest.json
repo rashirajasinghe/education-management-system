@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/education-management-system/static/css/main.24862ddb.css",
+    "main.js": "/education-management-system/static/js/main.b0eb69d7.js",
+    "index.html": "/education-management-system/index.html",
+    "main.24862ddb.css.map": "/education-management-system/static/css/main.24862ddb.css.map",
+    "main.b0eb69d7.js.map": "/education-management-system/static/js/main.b0eb69d7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.24862ddb.css",
+    "static/js/main.b0eb69d7.js"
+  ]
+}
